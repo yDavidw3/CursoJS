@@ -1,7 +1,7 @@
 var nome = prompt('Qual o seu nome?');
 document.write(`Olá, ${nome}! Seu nome tem ${nome.length} letras.<br>`);
 document.write(`seu nome em letras maiúsculas fica ${nome.toUpperCase()}<br>`);
-document.write(`seu nome em letras minúsculas fica ${nome.toLowerCase()}`)
+document.write(`seu nome em letras minúsculas fica ${nome.toLowerCase()}`);
 
 var n1 = 1545.5;
 n1.toFixed(2);
