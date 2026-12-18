@@ -1,5 +1,5 @@
 # [Aula 6 - Tratamento de dados](https://www.youtube.com/watch?v=OJgu_KCCUSY)
-Aula focada em demontrar alguns tipos de dados e conversões como String, Number, Boolean.
+Aula focada em demontrar alguns tipos de dados e conversões.
 
 > #### `Number()` ou `Number.parseInt()/parseFloat()`
 O Number() se adapta automáticamente ao valor digitado. parseInt() e parseFloat() são para receber ___<b>exclusivamente</b>___ tipos de dados Integer ou Float
