@@ -1,9 +1,9 @@
 # [Aula 4 - Criando seu primeiro script](https://www.youtube.com/watch?v=OmmJBfcMJA8)
 Primeira aula prática do curso, onde foram demonstradas e utilizadas as funções:
 
-> #### ```.alert()```
+> #### ```alert()```
 Para exibir uma mensagem na tela.
-> #### ```.confirm()```
+> #### ```confirm()```
 Para exibir, também, uma caixa de diálogo na tela, porém com ação de confirmar ou recusar.
-> #### ```.prompt()```
+> #### ```prompt()```
 Para exibir uma caixa de diálogo onde o usuário pode escrever.
