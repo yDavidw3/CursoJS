@@ -8,8 +8,8 @@ O curso tem um total de 40 horas, com 34 aulas divididas e estruturadas por mód
 - [x] Aula 3 - Dando os primeiros passos
 - [x] Aula 4 - Criando seu primiero script
 > ###  Módulo B: Comandos básicos do JavaScript
-- [ ] Aula 5 - Variáveis e Tipos Primitivos
-- [ ] Aula 6 - Tratamento de dados
+- [x] Aula 5 - Variáveis e Tipos Primitivos
+- [x] Aula 6 - Tratamento de dados
 - [ ] Aula 7 - Operadores (Parte 1)
 - [ ] Aula 8 - Operadores (Parte 2)
 > ###  Módulo C: Entendendo o DOM
